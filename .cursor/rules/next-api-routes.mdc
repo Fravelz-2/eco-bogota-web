@@ -1,0 +1,11 @@
+---
+description: Next.js API routes and external API client
+globs: src/lib/api/**/*
+alwaysApply: false
+---
+
+# API — eco-bogota-web
+
+- Cliente HTTP: `src/lib/api/client.ts` → `NEXT_PUBLIC_API_URL`.
+- Admin protegido: token JWT en headers (futuro).
+- SEO pages fetch server-side con `apiFetch`.

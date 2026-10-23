@@ -1,0 +1,15 @@
+{
+  "ignore": {
+    "rules": [],
+    "overrides": [
+      {
+        "files": ["src/app/actions/auth.ts"],
+        "rules": ["react-doctor/server-auth-actions"]
+      },
+      {
+        "files": ["src/components/icons/icons.tsx"],
+        "rules": ["react-doctor/no-multi-comp"]
+      }
+    ]
+  }
+}

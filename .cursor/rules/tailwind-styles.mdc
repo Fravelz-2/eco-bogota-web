@@ -1,0 +1,11 @@
+---
+description: Tailwind styling conventions
+globs: src/**/*.tsx
+alwaysApply: false
+---
+
+# Tailwind — eco-bogota-web
+
+- Paleta principal: `emerald-*` (verde EcoBogotá).
+- Admin: fondo `slate-950`, acentos `emerald-400/700`.
+- Preferir utilidades Tailwind sobre CSS inline.

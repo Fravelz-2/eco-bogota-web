@@ -1,0 +1,15 @@
+minimumReleaseAge: 10080
+
+trustPolicy: no-downgrade
+
+# Dependabot tira de undici-types@6.x publicado antes de provenance.
+# El check es por fecha, no por semver.
+trustPolicyIgnoreAfter: 525600
+
+overrides:
+  next: "16.4.2"
+
+allowBuilds:
+  '@sentry/cli': true
+  sharp: true
+  unrs-resolver: true

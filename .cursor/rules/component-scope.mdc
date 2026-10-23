@@ -1,0 +1,17 @@
+---
+description: Component scope for Next.js EcoBogotá web
+globs: src/**/*
+alwaysApply: false
+---
+
+# Alcance — eco-bogota-web
+
+| Ruta | Ubicación |
+| --- | --- |
+| Landing pública | `src/app/(public)/` |
+| Panel admin | `src/app/(admin)/admin/` |
+| Cliente API | `src/lib/api/` |
+| Componentes compartidos | `src/components/` |
+
+Repo hermano Flutter: `../app/`
+Repo API: `../api/`
