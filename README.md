@@ -26,7 +26,7 @@ Sitio desplegado en [ecobogota.vercel.app](https://ecobogota.vercel.app), con CI
   </a>
 </p>
 
-## ✨ Características
+## Características
 
 - Mapa público y admin.
 - CI en `ci.yml`, `pnpm test` y pruebas de navegador.
@@ -35,13 +35,13 @@ Sitio desplegado en [ecobogota.vercel.app](https://ecobogota.vercel.app), con CI
 > [!NOTE]
 > El mapa pide la API. Abrir solo este repo no muestra el piloto entero.
 
-## 🛠️ Tecnologías
+## Tecnologías
 
 - **Next.js y React** — sitio y admin.
 - **Leaflet** — el mapa. No tiene icono en la grilla.
 - **pnpm** — scripts del repo.
 
-## 🚀 Inicio rápido
+## Inicio rápido
 
 ```bash
 cp .env.example .env.local
@@ -52,14 +52,14 @@ pnpm dev
 > [!IMPORTANT]
 > Copia `.env.example` a `.env.local`. Sin esa URL de API el mapa no tiene datos.
 
-## 📖 Uso
+## Uso
 
 `pnpm test` corre las pruebas de unidad. `pnpm test:e2e` pide el navegador de Playwright.
 
 > [!TIP]
 > Enséñalo junto a eco-bogota-api. Por separado parece un mapa suelto.
 
-## 🤝 Contribuir
+## Contribuir
 
 > [!CAUTION]
 > El piloto está cerrado. Pulir la web no lo convierte en un servicio al que invitar gente.
@@ -69,6 +69,6 @@ Repositorio de [FraVelz](https://github.com/FraVelz).
 > [!WARNING]
 > No subas `.env.local`.
 
-## 📄 Licencia
+## Licencia
 
 Este repositorio no incluye un archivo de licencia.
