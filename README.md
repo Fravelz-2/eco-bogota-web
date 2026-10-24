@@ -1,35 +1,47 @@
-# EcoBogotá Web
+<p align="center">
+  <a href="README.md">Español</a> · <a href="README.en.md">English</a>
+</p>
 
-[English version](./README.EN.md)
+<h1 align="center">EcoBogotá Web</h1>
 
-Sitio público y panel de EcoBogotá: clasificar residuos, ver el mapa y administrar el servicio. Habla con [eco-bogota-api](https://github.com/FraVelz/eco-bogota-api). La app móvil está en [eco-bogota-app](https://github.com/FraVelz/eco-bogota-app). El entorno compartido está en [eco-bogota-meta](https://github.com/FraVelz/eco-bogota-meta).
+<p align="center">
+  <img src="public/og-image.png" alt="Imagen de presentación de EcoBogotá" width="100%">
+</p>
 
-| | |
-| --- | --- |
-| Autor | [Fravelz](https://github.com/FraVelz) |
-| Licencia | No hay archivo de licencia en el repositorio. |
-| Sitio | https://ecobogota.vercel.app |
+<p align="center">Mapa y admin del piloto. Solo se entiende con la API.</p>
 
-## Tecnologías
+Sitio desplegado en [ecobogota.vercel.app](https://ecobogota.vercel.app), con CI y pruebas. El propio repo lo marca como piloto cerrado.
 
-- Next.js, React, TypeScript, Tailwind CSS
-- Leaflet
-- pnpm
+<p align="center">
+  <a href="https://github.com/FraVelz/eco-bogota-web/actions/workflows/ci.yml"><img src="https://github.com/FraVelz/eco-bogota-web/actions/workflows/ci.yml/badge.svg" alt="Estado de CI"></a>
+</p>
 
-## Estructura base
+<p align="center">
+  <a href="https://skillicons.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,pnpm&theme=dark&perline=6">
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,pnpm&theme=light&perline=6">
+      <img alt="Next.js, React, TypeScript, Tailwind, pnpm" src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,pnpm&perline=6">
+    </picture>
+  </a>
+</p>
 
-Esqueleto del repositorio. El contenido interno cambia; estas piezas se mantienen.
+## ✨ Características
 
-```text
-src/
-  app/          rutas (público, panel, admin)
-  components/   interfaz
-  lib/          cliente de la API
-public/         estáticos
-docs/           notas del producto
-```
+- Mapa público y admin.
+- CI en `ci.yml`, `pnpm test` y pruebas de navegador.
+- Piloto cerrado. La mitad que falta es eco-bogota-api.
 
-## Puesta en marcha
+> [!NOTE]
+> El mapa pide la API. Abrir solo este repo no muestra el piloto entero.
+
+## 🛠️ Tecnologías
+
+- **Next.js y React** — sitio y admin.
+- **Leaflet** — el mapa. No tiene icono en la grilla.
+- **pnpm** — scripts del repo.
+
+## 🚀 Inicio rápido
 
 ```bash
 cp .env.example .env.local
@@ -37,4 +49,26 @@ pnpm install
 pnpm dev
 ```
 
-La URL de la API va en el entorno (`NEXT_PUBLIC_API_URL`).
+> [!IMPORTANT]
+> Copia `.env.example` a `.env.local`. Sin esa URL de API el mapa no tiene datos.
+
+## 📖 Uso
+
+`pnpm test` corre las pruebas de unidad. `pnpm test:e2e` pide el navegador de Playwright.
+
+> [!TIP]
+> Enséñalo junto a eco-bogota-api. Por separado parece un mapa suelto.
+
+## 🤝 Contribuir
+
+> [!CAUTION]
+> El piloto está cerrado. Pulir la web no lo convierte en un servicio al que invitar gente.
+
+Repositorio de [FraVelz](https://github.com/FraVelz).
+
+> [!WARNING]
+> No subas `.env.local`.
+
+## 📄 Licencia
+
+Este repositorio no incluye un archivo de licencia.
