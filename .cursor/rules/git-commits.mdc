@@ -9,4 +9,4 @@ alwaysApply: true
 - Use `git commit -F /tmp/commit-msg.txt` and verify with `git log -1 --format=%B`.
 - **Never** push unless the user explicitly requests it.
 
-Follow [`.cursor/commands/auto-commit.md`](../commands/auto-commit.md).
+Follow `~/.cursor/commands/auto-commit.md`.
